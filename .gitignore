@@ -1,0 +1,9 @@
+# YOLO model weights
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Ultralytics cache
+*.cache
